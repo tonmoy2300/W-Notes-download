@@ -5,14 +5,14 @@ whiteboard, a PDF library you can write on, and study tools — all stored on yo
 
 ## Download
 
-👉 **[Download the latest version (APK)](../../releases/latest)** — open the release and tap **W-Notes-1.0.0.apk**.
+👉 **[Download the latest version (APK)](../../releases/latest)** — open the release and tap **W-Notes-1.0.1.apk**.
 
 Needs **Android 11 or newer**. Made for tablets with a stylus (tested on a Samsung Galaxy Tab S10 FE with S Pen);
 it also runs on phones.
 
 ## How to install
 
-1. Download `W-Notes-1.0.0.apk` on your tablet.
+1. Download `W-Notes-1.0.1.apk` on your tablet.
 2. Open it. Android will ask to allow installing apps from your browser or Files app — tap **Settings**, turn on
    **Allow from this source**, then go back.
 3. Tap **Install**, then **Open**.
@@ -21,6 +21,9 @@ Android may show a Play Protect message because the app isn't from the Play Stor
 
 **Updating:** download the newer APK and install it over the old one. Your notes stay. Back up first anyway
 (**Settings → Backup & restore**).
+
+**Have 1.0.0?** Please update to 1.0.1: in 1.0.0, writing and text could disappear while scrolling through a note.
+Your notes were never lost; they just weren't drawn. 1.0.1 fixes it.
 
 ## What's inside
 
@@ -43,8 +46,8 @@ Android may show a Play Protect message because the app isn't from the Play Stor
 
 ## Check your download (optional)
 
-SHA-256 of `W-Notes-1.0.0.apk`:
+SHA-256 of `W-Notes-1.0.1.apk`:
 
 ```
-5d9d852f71eaf6e3f740a9b0cf2f4e52859c5dfbe060c73ccbccf9bebd1809ba
+4d6ebb48268a7d76ddc47dec1f58b0b3e80ffb7a399c7164ef164df92cf98af3
 ```
